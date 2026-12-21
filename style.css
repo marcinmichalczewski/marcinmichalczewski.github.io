@@ -42,3 +42,13 @@
 
 /* Czytelnia */
 .reading-group{margin-top:48px}.reading-book{color:var(--muted);font:500 16px/1.5 var(--sans);margin-bottom:8px}.reading-fiction p{margin-bottom:.82em}.reading-fiction .workshop-header .reading-book{margin-bottom:10px}.reading-fiction .workshop-header .workshop-lead{margin-top:14px}
+
+
+/* Profile autora */
+.social-links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;line-height:1.55;align-items:center}
+.social-links a{font-weight:600;text-decoration:none;padding:5px 0;white-space:nowrap}
+.social-links a:hover{text-decoration:underline}
+.hero .social-links{margin-top:20px;color:var(--gold)}
+.author .social-links{margin-top:20px;color:var(--gold-dark)}
+.footer-social{padding:0 0 15px;margin-bottom:15px;border-bottom:1px solid #ffffff20;color:var(--gold)}
+@media(max-width:780px){.social-links{gap:4px 16px}.foot-inner{flex-wrap:wrap}.hero .social-links{margin-top:16px}}
