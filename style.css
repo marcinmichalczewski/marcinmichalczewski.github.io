@@ -39,3 +39,6 @@
 .related h2{font-size:30px;margin:0 0 15px}
 .related p{margin:12px 0 0;color:var(--muted)}
 @media(max-width:780px){.crumbs{margin-bottom:24px}.reading .workshop-header{padding-top:10px}.article-card{padding:23px 0}.related{margin-top:36px}}
+
+/* Czytelnia */
+.reading-group{margin-top:48px}.reading-book{color:var(--muted);font:500 16px/1.5 var(--sans);margin-bottom:8px}.reading-fiction p{margin-bottom:.82em}.reading-fiction .workshop-header .reading-book{margin-bottom:10px}.reading-fiction .workshop-header .workshop-lead{margin-top:14px}
